@@ -10,7 +10,13 @@ Explore my dashboard projects below. Each dashboard link has its own dedicated R
 
 ![Heart Attack Analysis Dashboard](1_Heart_Attack_Analysis_Dashboard/images/heart_attack_analysis_dashboard.png)
 
-[**View Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/benjamin.chan2354/viz/HeartAttackAnalysisDashboard_17962965846310/ABAVDashboard?publish=yes)
+
+<p style="margin-top: -20px;">
+<a href="https://public.tableau.com/app/profile/benjamin.chan2354/viz/HeartAttackAnalysisDashboard_17962965846310/ABAVDashboard?publish=yes" style="font-size:28px; font-weight:bold;">
+  View Interactive Dashboard on Tableau Public
+</a>
+<p style="margin-bottom: 25px;">
+
 
 🛠️ **Key Tableau Skills Utilised:**
 - Dashboard Design, Layout and Formatting
