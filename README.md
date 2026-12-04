@@ -11,11 +11,7 @@ Explore my dashboard projects below. Each dashboard link has its own dedicated R
 ![Heart Attack Analysis Dashboard](1_Heart_Attack_Analysis_Dashboard/images/heart_attack_analysis_dashboard.png)
 
 
-<p style="margin-top: -20px;">
-<a href="https://public.tableau.com/app/profile/benjamin.chan2354/viz/HeartAttackAnalysisDashboard_17962965846310/ABAVDashboard?publish=yes" style="font-size:28px; font-weight:bold;">
-  View Interactive Dashboard on Tableau Public
-</a>
-<p style="margin-bottom: 25px;">
+### [**View Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/benjamin.chan2354/viz/HeartAttackAnalysisDashboard_17962965846310/ABAVDashboard?publish=yes)
 
 
 🛠️ **Key Tableau Skills Utilised:**
@@ -29,4 +25,4 @@ Explore my dashboard projects below. Each dashboard link has its own dedicated R
 - KPI Development and Visualisation
 - Interactive Dashboard Development
 
-[**View Full Project Details (README)**](./1_Heart_Attack_Analysis_Dashboard/README.md)
+### [**View Full Project Details (README)**](./1_Heart_Attack_Analysis_Dashboard/README.md)
