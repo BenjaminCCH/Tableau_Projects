@@ -2,7 +2,7 @@
 
 ![Heart Attack Analysis Dashboard](gif/animation.gif)
 
-[**View Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/benjamin.chan2354/viz/HeartAttackAnalysisDashboard_17962965846310/ABAVDashboard?publish=yes)
+### [**View Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/benjamin.chan2354/viz/HeartAttackAnalysisDashboard_17962965846310/ABAVDashboard?publish=yes)
 
 ## 📌 Introduction
 
