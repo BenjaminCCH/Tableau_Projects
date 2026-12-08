@@ -5,10 +5,15 @@
 ### [**View Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/benjamin.chan2354/viz/HeartAttackAnalysisDashboard_17962965846310/ABAVDashboard?publish=yes)
 
 ## 📌 Introduction
-
+### 📝 Project Description
 This project focuses on developing an interactive **Heart Attack Analysis Dashboard** using Tableau and the **BRFSS 2022 Indicators of Heart Disease Dataset**.
 
 The dashboard explores heart attack prevalence across different demographic groups, geographical regions, and health-related indicators, providing an interactive way to examine patterns and distributions within the dataset.
+
+
+### 📥 Dashboard File
+
+You can find the Tableau packaged workbook here: [**Heart Attack Analysis Dashboard (.twbx)**](./Heart%20Attack%20Analysis%20Dashboard.twbx). Download and open it in **Tableau Desktop** to explore the data, calculated fields, visualisations, and interactive dashboard.
 
 
 ### 📂 Data Source
@@ -18,11 +23,6 @@ The dashboard explores heart attack prevalence across different demographic grou
 **Source:** [Kaggle – Personal Key Indicators of Heart Disease](https://www.kaggle.com/datasets/kamilpytlak/personal-key-indicators-of-heart-disease/data)
 
 The dataset contains health-related indicators, demographic information, and heart disease-related data collected through the 2022 Behavioural Risk Factor Surveillance System (BRFSS).
-
-
-### 📥 Dashboard File
-
-You can find the Tableau packaged workbook here: [**Heart Attack Analysis Dashboard (.twbx)**](./Heart%20Attack%20Analysis%20Dashboard.twbx). Download and open it in **Tableau Desktop** to explore the data, calculated fields, visualisations, and interactive dashboard.
 
 
 ## 🛠️ Skills Showcased
