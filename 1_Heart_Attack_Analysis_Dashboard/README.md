@@ -10,10 +10,13 @@ This project focuses on developing an interactive **Heart Attack Analysis Dashbo
 
 The dashboard explores heart attack prevalence across different demographic groups, geographical regions, and health-related indicators, providing an interactive way to examine patterns and distributions within the dataset.
 
-
 ### 📥 Dashboard File
 
 You can find the Tableau packaged workbook here: [**Heart Attack Analysis Dashboard (.twbx)**](./Heart%20Attack%20Analysis%20Dashboard.twbx). Download and open it in **Tableau Desktop** to explore the data, calculated fields, visualisations, and interactive dashboard.
+
+### 🧰 Tools
+
+- **Tableau Desktop**
 
 
 ### 📂 Data Source
